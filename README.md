@@ -1,5 +1,14 @@
 # vscode-aem
 
+> **This project is deprecated and no longer maintained.**
+> It has been rewritten from scratch as **[aemkit](https://github.com/windelicato/aemkit)**:
+>
+> - VS Code extension: [AEM Kit (`windelicato.aemkit-vscode`)](https://marketplace.visualstudio.com/items?itemName=windelicato.aemkit-vscode)
+> - Command line: `npm install -g aemkit-cli` (the command is `aem`)
+> - An MCP server for AI agents: `npx -y aemkit-cli mcp`
+>
+> The rewrite works the same on macOS, Linux and Windows, and adds named dev/stage/prod environments, CRXDE-style repository browsing, Query Builder and content sync between environments. Its commands and settings differ from this extension's, so check the [documentation](https://github.com/windelicato/aemkit#readme) when you switch.
+
 <p align="center">
   <img src="images/logo.png" width="120" alt="AEM Maven Helper Logo" style="margin-bottom: 1em;"/>
 </p>
